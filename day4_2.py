@@ -1,0 +1,2 @@
+import Kankana
+print(Kankana.my_favourite_person)
